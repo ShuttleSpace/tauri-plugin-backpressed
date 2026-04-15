@@ -1,0 +1,31 @@
+"$schema" = "./schemas/schema.json"
+
+[[permission]]
+identifier = "allow-resolve-backpressed"
+description = "Allow JS to resolve pending backpressed decision"
+commands.allow = ["resolve_backpressed"]
+
+[[permission]]
+identifier = "allow-resolve-backpressed-mobile"
+description = "Allow Rust bridge to call the mobile resolveBackpressed command"
+commands.allow = ["resolveBackpressed"]
+
+[[permission]]
+identifier = "allow-register-listener"
+description = "Allow JS to register plugin event listeners"
+commands.allow = ["register_listener"]
+
+[[permission]]
+identifier = "allow-remove-listener"
+description = "Allow JS to remove plugin event listeners"
+commands.allow = ["remove_listener"]
+
+[[set]]
+identifier = "default"
+description = "Default permissions for backpressed plugin"
+permissions = [
+  "allow-resolve-backpressed",
+  "allow-resolve-backpressed-mobile",
+  "allow-register-listener",
+  "allow-remove-listener",
+]

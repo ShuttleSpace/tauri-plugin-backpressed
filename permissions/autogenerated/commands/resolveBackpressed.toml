@@ -1,0 +1,13 @@
+# Automatically generated - DO NOT EDIT!
+
+"$schema" = "../../schemas/schema.json"
+
+[[permission]]
+identifier = "allow-resolveBackpressed"
+description = "Enables the resolveBackpressed command without any pre-configured scope."
+commands.allow = ["resolveBackpressed"]
+
+[[permission]]
+identifier = "deny-resolveBackpressed"
+description = "Denies the resolveBackpressed command without any pre-configured scope."
+commands.deny = ["resolveBackpressed"]
